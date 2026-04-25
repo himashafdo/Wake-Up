@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <!-- Dashed track (sleepers) -->
+    <LinearLayout
+        android:id="@+id/sleepers"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal" />
+
+    <!-- Rails (two thin lines) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="28dp"
+        android:background="#374151" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="18dp"
+        android:background="#374151" />
+
+    <!-- Train -->
+    <ImageView
+        android:id="@+id/trainImage"
+        android:layout_width="80dp"
+        android:layout_height="40dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/ic_train" />
+
+    <!-- Distant stars / dots for atmosphere -->
+    <View
+        android:layout_width="3dp"
+        android:layout_height="3dp"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="20dp"
+        android:background="#3B82F6"
+        android:alpha="0.5" />
+
+    <View
+        android:layout_width="2dp"
+        android:layout_height="2dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="35dp"
+        android:background="#8B9BB4"
+        android:alpha="0.4" />
+
+    <View
+        android:layout_width="3dp"
+        android:layout_height="3dp"
+        android:layout_gravity="top|end"
+        android:layout_marginEnd="60dp"
+        android:layout_marginTop="15dp"
+        android:background="#60A5FA"
+        android:alpha="0.5" />
+
+</FrameLayout>

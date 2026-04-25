@@ -1,0 +1,25 @@
+# Android Studio / IntelliJ
+*.iml
+.gradle/
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Build output
+build/
+app/build/
+**/build/
+
+# Keystore — NEVER commit
+*.jks
+*.keystore
+keystore.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

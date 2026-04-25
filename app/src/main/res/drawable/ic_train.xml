@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="40dp"
+    android:viewportWidth="80"
+    android:viewportHeight="40">
+
+    <!-- Train body (main cabin) -->
+    <path
+        android:pathData="M8,12 L64,12 L64,32 L8,32 Z"
+        android:fillColor="#3B82F6" />
+
+    <!-- Engine front (slightly taller/rounded nose) -->
+    <path
+        android:pathData="M64,14 L72,14 Q74,14 74,16 L74,30 Q74,32 72,32 L64,32 Z"
+        android:fillColor="#60A5FA" />
+
+    <!-- Window 1 -->
+    <path
+        android:pathData="M14,16 L24,16 L24,24 L14,24 Z"
+        android:fillColor="#0B1221" />
+
+    <!-- Window 2 -->
+    <path
+        android:pathData="M28,16 L38,16 L38,24 L28,24 Z"
+        android:fillColor="#0B1221" />
+
+    <!-- Window 3 -->
+    <path
+        android:pathData="M42,16 L52,16 L52,24 L42,24 Z"
+        android:fillColor="#0B1221" />
+
+    <!-- Front window -->
+    <path
+        android:pathData="M66,17 L72,17 L72,23 L66,23 Z"
+        android:fillColor="#0B1221" />
+
+    <!-- Wheel 1 -->
+    <path
+        android:pathData="M16,32 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0"
+        android:fillColor="#1F2937" />
+
+    <!-- Wheel 2 -->
+    <path
+        android:pathData="M30,32 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0"
+        android:fillColor="#1F2937" />
+
+    <!-- Wheel 3 -->
+    <path
+        android:pathData="M46,32 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0"
+        android:fillColor="#1F2937" />
+
+    <!-- Wheel 4 -->
+    <path
+        android:pathData="M66,32 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0"
+        android:fillColor="#1F2937" />
+
+    <!-- Headlight glow -->
+    <path
+        android:pathData="M74,19 L76,18 L76,22 L74,21 Z"
+        android:fillColor="#FCD34D" />
+
+    <!-- Roof accent line -->
+    <path
+        android:pathData="M8,12 L64,12 L64,14 L8,14 Z"
+        android:fillColor="#2563EB" />
+
+</vector>
