@@ -1,0 +1,9 @@
+[out:json][timeout:300];
+area["ISO3166-1"="LK"][admin_level=2]->.lk;
+(
+  nwr["railway"~"^(station|halt)$"](area.lk);
+  nwr["public_transport"="station"]["train"="yes"](area.lk);
+)->.s;
+way["railway"~"^(rail|narrow_gauge)$"](area.lk)->.r;
+.s out center tags;
+.r out geom tags;
